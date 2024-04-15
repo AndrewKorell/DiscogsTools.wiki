@@ -26,7 +26,7 @@ edit  | static text  | static text | static text | static test | static text | s
 ## edit view
 
 
-|ID:               | <Link>                               |
+|ID:               | Link                               |
 |:-----------------|:-------------------------------------|
 |Description:      | static text                          |
 |Country / Year    | static text / dddd                   |
