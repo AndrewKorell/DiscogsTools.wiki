@@ -16,23 +16,35 @@ TBD UI Library
 
 Refresh <button>
 Save <button>
+ 
+## Table View
 
-price | Artist       | Title       | Description | media/cover | comments      | 
-------|--------------|-------------|-------------|-------------|---------------|
-edit  | static text  | static text | static test | drop / drop | edit text     |
+price | Artist       | Title       | CAT NO.     | Format      | media/cover | comments      | 
+------|--------------|-------------|-------------|-------------|-------------|---------------|
+edit  | static text  | static text | static text | static test | static text | static text   |
+
+## edit view
+
+|------------------|----------------|
+|ID:               | <Link>         |
+|------------------|----------------|
+|Description:      | <static text>  |
+|------------------|----------------|
+|Country:          | <static text>  |
+|------------------|----------------|
+|Year:             | <static text>  |
+|------------------|----------------|
+|Labels:           | <static text>  | 
+|-----------------------------------|
 
 
+price <current edit>
+media grade: drop-down
+cover grade: drop-down
+comments: <multi-line edit box>
+<cancel button> <save button>
 
-PRICE<edit> 
-Artist
-Album-Title
-Label 
-Catalog No.
-Formats
-Description
-vinyl-condition <drop-down>
-cover-condition <drop-down>
-comments <edit>
+
 
 
 
