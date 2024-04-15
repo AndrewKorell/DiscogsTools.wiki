@@ -10,7 +10,31 @@ I have been collecting records for over ten years, but only recently began tryin
 # Implementation
 My original plan was to use a discogs_client python library but I decided to switch to straight API calls. This seems to be the best way to make it scaleable. 
 
-I still have to make a decision on the UI
+TBD UI Library 
+
+# UI
+
+Refresh <button>
+Save <button>
+
+price | Artist       | Title       | Description | media/cover | comments      | 
+------|--------------|-------------|-------------|-------------|---------------|
+edit  | static text  | static text | static test | drop / drop | edit text     |
+
+
+
+PRICE<edit> 
+Artist
+Album-Title
+Label 
+Catalog No.
+Formats
+Description
+vinyl-condition <drop-down>
+cover-condition <drop-down>
+comments <edit>
+
+
 
 
 
