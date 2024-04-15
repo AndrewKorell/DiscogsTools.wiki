@@ -32,6 +32,7 @@ edit  | static text  | static text | static text | static test | static text | s
 |Country / Year    | static text / dddd                   |
 |Labels:           | static text                          | 
 
+|                        |                                      |
 |:-----------------------|:-------------------------------------|
 |price                   |  currency edit                       |
 |media / cover grade:    |  drop-down  / drop-down              |
