@@ -25,24 +25,18 @@ edit  | static text  | static text | static text | static test | static text | s
 
 ## edit view
 
-|------------------|----------------|
-|ID:               | <Link>         |
-|------------------|----------------|
-|Description:      | <static text>  |
-|------------------|----------------|
-|Country:          | <static text>  |
-|------------------|----------------|
-|Year:             | <static text>  |
-|------------------|----------------|
-|Labels:           | <static text>  | 
-|-----------------------------------|
+
+|ID:               | <Link>                                 |
+|Description:      | <static text>                          |
+|Country:          | <static text>  |Year: | <static text>  | 
+|Labels:           | <static text>                          | 
 
 
-price <current edit>
-media grade: drop-down
-cover grade: drop-down
-comments: <multi-line edit box>
-<cancel button> <save button>
+|price        <current edit>
+|media grade: drop-down
+|cover grade: drop-down
+|comments: <multi-line edit box>
+|<cancel button> <save button>
 
 
 
