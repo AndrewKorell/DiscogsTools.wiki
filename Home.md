@@ -27,6 +27,7 @@ edit  | static text  | static text | static text | static test | static text | s
 
 
 |ID:               | <Link>                                 |
+|------------------|----------------------------------------|
 |Description:      | <static text>                          |
 |Country Year      | <static text>                          |
 |Labels:           | <static text>                          | 
